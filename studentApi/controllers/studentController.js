@@ -57,7 +57,7 @@ let insertStudent = async (req, res) => {
   } catch (error) {
     res.status(500).json({
       status: 0,
-      message: "Failed to get students",
+      message: "Failed to insert students",
       error: error.message,
     });
   }
@@ -90,7 +90,7 @@ let updateStudent = async (req, res) => {
   } catch (error) {
     res.status(500).json({
       status: 0,
-      message: "Failed to get students",
+      message: "Failed to update students",
       error: error.message,
     });
   }
@@ -117,7 +117,7 @@ let deleteStudent = async (req, res) => {
   } catch (error) {
     res.status(500).json({
       status: 0,
-      message: "Failed to get students",
+      message: "Failed to delete students",
       error: error.message,
     });
   }
