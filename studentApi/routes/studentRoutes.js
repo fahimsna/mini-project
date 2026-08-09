@@ -21,7 +21,7 @@ router.post("/insert", insertStudent);
 
 // UPDATE student
 router.put("/:id", updateStudent);
-
+router.patch("/:id", updateStudent);
 // DELETE student
 router.delete("/:id", deleteStudent);
 

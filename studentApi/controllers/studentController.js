@@ -77,8 +77,13 @@ let updateStudent = async (req, res) => {
       });
     }
 
-    student.name = data.name;
-    student.department = data.department;
+    if (data.name) {
+      student.name = data.name;
+    }
+
+    if (data.department) {
+      student.department = data.department;
+    }
 
     let result = await student.save();
 
