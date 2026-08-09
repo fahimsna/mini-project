@@ -1,6 +1,7 @@
 let express = require("express");
 let mongoose = require("mongoose");
 require("dotenv").config();
+let logger = require("./middleware/logger");
 
 let studentRoutes = require("./routes/studentRoutes");
 
@@ -8,6 +9,7 @@ let app = express();
 
 // Middleware
 app.use(express.json());
+app.use(logger);
 
 // Student routes
 app.use("/api/students", studentRoutes);
