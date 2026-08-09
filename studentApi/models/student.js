@@ -1,0 +1,17 @@
+let mongoose = require("mongoose");
+
+let studentSchema = new mongoose.Schema({
+  name: {
+    type: String,
+    required: true,
+  },
+
+  department: {
+    type: String,
+    required: true,
+  },
+});
+
+let Student = mongoose.model("Student", studentSchema);
+
+module.exports = Student;
